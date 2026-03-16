@@ -1,0 +1,2 @@
+../Src/drivers/devices/pir.c:8:6:PIR_Init	1
+../Src/drivers/devices/pir.c:14:9:PIR_IsMotionDetected	1

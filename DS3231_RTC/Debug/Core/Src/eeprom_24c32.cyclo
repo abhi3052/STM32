@@ -1,0 +1,2 @@
+../Core/Src/eeprom_24c32.c:3:19:EEPROM_Write	3
+../Core/Src/eeprom_24c32.c:22:19:EEPROM_Read	2

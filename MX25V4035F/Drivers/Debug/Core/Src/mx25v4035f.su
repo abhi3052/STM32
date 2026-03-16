@@ -1,0 +1,9 @@
+../Core/Src/mx25v4035f.c:6:13:Flash_SendCmd	24	static
+../Core/Src/mx25v4035f.c:13:10:Flash_ReadID	24	static
+../Core/Src/mx25v4035f.c:25:6:Flash_WriteEnable	24	static
+../Core/Src/mx25v4035f.c:32:9:Flash_ReadStatus	24	static
+../Core/Src/mx25v4035f.c:42:6:Flash_WaitBusy	16	static
+../Core/Src/mx25v4035f.c:46:6:Flash_PageProgram	32	static
+../Core/Src/mx25v4035f.c:63:6:Flash_ReadData	32	static
+../Core/Src/mx25v4035f.c:76:6:Flash_SectorErase	24	static
+../Core/Src/mx25v4035f.c:92:6:Flash_ChipErase	24	static

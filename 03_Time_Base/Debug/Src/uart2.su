@@ -1,0 +1,5 @@
+../Src/uart2.c:4:5:__io_putchar	16	static
+../Src/uart2.c:10:6:UART2_Init	4	static
+../Src/uart2.c:34:6:UART2_Write	16	static
+../Src/uart2.c:40:6:UART2_WriteChar	16	static
+../Src/uart2.c:46:6:UART2_WriteString	16	static

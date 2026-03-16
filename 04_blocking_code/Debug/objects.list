@@ -1,0 +1,7 @@
+"./Src/Led.o"
+"./Src/main.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Src/time_base.o"
+"./Src/uart2.o"
+"./Startup/startup_stm32f401ccux.o"

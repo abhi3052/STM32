@@ -1,0 +1,4 @@
+../Src/time_base.c:8:6:SysTick_Handler	4	static
+../Src/time_base.c:13:10:GetTick	4	static
+../Src/time_base.c:19:6:Delay_ms	24	static
+../Src/time_base.c:29:6:SysTick_Init	4	static,ignoring_inline_asm

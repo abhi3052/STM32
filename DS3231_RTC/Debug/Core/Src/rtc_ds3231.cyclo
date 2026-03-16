@@ -1,0 +1,5 @@
+../Core/Src/rtc_ds3231.c:4:16:bcd2dec	1
+../Core/Src/rtc_ds3231.c:8:16:dec2bcd	1
+../Core/Src/rtc_ds3231.c:13:6:DS3231_Init	1
+../Core/Src/rtc_ds3231.c:22:6:DS3231_SetTime	1
+../Core/Src/rtc_ds3231.c:36:6:DS3231_GetTime	1

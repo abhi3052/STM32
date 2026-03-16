@@ -1,0 +1,5 @@
+../Src/drivers/mcu/i2c.c:3:6:I2C1_Init	1
+../Src/drivers/mcu/i2c.c:24:6:I2C_Start	2
+../Src/drivers/mcu/i2c.c:30:6:I2C_Address	2
+../Src/drivers/mcu/i2c.c:37:6:I2C_Write	2
+../Src/drivers/mcu/i2c.c:43:6:I2C_Stop	1

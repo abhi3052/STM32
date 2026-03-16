@@ -1,0 +1,5 @@
+../Src/uart2.c:4:5:__io_putchar	1
+../Src/uart2.c:10:6:UART2_Init	1
+../Src/uart2.c:34:6:UART2_Write	2
+../Src/uart2.c:40:6:UART2_WriteChar	2
+../Src/uart2.c:46:6:UART2_WriteString	2

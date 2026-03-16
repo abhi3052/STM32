@@ -1,0 +1,4 @@
+../Src/Led.c:3:6:LED_Init	4	static
+../Src/Led.c:19:6:LED_On	4	static
+../Src/Led.c:25:6:LED_Off	4	static
+../Src/Led.c:30:6:LED_Toggle	4	static

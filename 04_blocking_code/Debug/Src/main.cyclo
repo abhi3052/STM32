@@ -1,0 +1,7 @@
+../Src/main.c:11:5:motor_main	1
+../Src/main.c:22:5:valve_main	1
+../Src/main.c:34:5:main	2
+../Src/main.c:66:6:Motor_Run	1
+../Src/main.c:71:6:Motor_Stop	1
+../Src/main.c:76:6:Valve_Open	1
+../Src/main.c:81:6:Valve_Close	1

@@ -1,0 +1,6 @@
+../Src/drivers/devices/ssd1306.c:6:6:SSD1306_Command	16	static
+../Src/drivers/devices/ssd1306.c:18:6:SSD1306_Data	24	static
+../Src/drivers/devices/ssd1306.c:34:6:SSD1306_SetCursor	16	static
+../Src/drivers/devices/ssd1306.c:41:6:SSD1306_Clear	16	static
+../Src/drivers/devices/ssd1306.c:54:6:SSD1306_Init	8	static
+../Src/drivers/devices/ssd1306.c:88:6:SSD1306_Test	16	static

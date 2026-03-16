@@ -1,0 +1,7 @@
+E:/2.STM32_Projects/Security Camera/Chip_header/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Src/drivers/mcu/uart.c:10:6:uart2_init	1
+../Src/drivers/mcu/uart.c:48:6:uart2_write_char	2
+../Src/drivers/mcu/uart.c:55:6:uart2_write_string	2
+../Src/drivers/mcu/uart.c:64:5:uart2_available	1
+../Src/drivers/mcu/uart.c:70:6:uart2_read	2
+../Src/drivers/mcu/uart.c:82:6:USART2_IRQHandler	3
